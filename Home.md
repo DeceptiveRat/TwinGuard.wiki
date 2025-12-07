@@ -1,5 +1,9 @@
 # Files
 ## 1. ui.py
+### Objective
+- Provide interface for user to interact with programs.
+- Alert users to detected anomalies and provide advice on how to handle them.
+- Manage programs automatically so user doesn't have to.
 
 ## 2. PacketCapture.py
 
