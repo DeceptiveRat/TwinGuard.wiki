@@ -13,3 +13,7 @@
 - Keep track of SSIDs and their associated BSSIDs. If a SSID is mapped to a new BSSID, save it and alert port 5002.
 
 ## 4. AnomalyDetector.py
+
+## 5. ESP32_ap.ino
+### Objective
+- Make ESP32 act as AP.
