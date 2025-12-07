@@ -7,9 +7,9 @@
 
 ## 2. PacketCapture.py
 ### Objective
--This module captures real-time TCP/UDP traffic using pyshark, simultaneously extracting Wi-Fi context (RSSI, BSSID) via OS commands (netsh / nmcli). 
--It resolves Windows asyncio compatibility issues and streams processed data packet-by-packet via UDP socket (Port 5001). 
--The script features CLI argument support for flexible configuration and serializes network metrics into JSON for immediate downstream analysis.
+- This module captures real-time TCP/UDP traffic using pyshark, simultaneously extracting Wi-Fi context (RSSI, BSSID) via OS commands (netsh / nmcli). 
+- It resolves Windows asyncio compatibility issues and streams processed data packet-by-packet via UDP socket (Port 5001). 
+- The script features CLI argument support for flexible configuration and serializes network metrics into JSON for immediate downstream analysis.
 ## 3. Preprocessor.py
 ### Objective
 - Preprocess raw data from port 5001 and extract meaningful data. Then send data to port 5002.
