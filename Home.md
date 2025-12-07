@@ -6,6 +6,7 @@
 - Manage programs automatically so user doesn't have to.
 
 ## 2. PacketCapture.py
+### Objective
 -This module captures real-time TCP/UDP traffic using pyshark, simultaneously extracting Wi-Fi context (RSSI, BSSID) via OS commands (netsh / nmcli). 
 -It resolves Windows asyncio compatibility issues and streams processed data packet-by-packet via UDP socket (Port 5001). 
 -The script features CLI argument support for flexible configuration and serializes network metrics into JSON for immediate downstream analysis.
